@@ -99,6 +99,10 @@ These findings are descriptive and should be interpreted alongside customer coun
 
 The interactive Power BI dashboard provides a consolidated view of customer shopping behaviour.
 
+## Dashboard Preview
+
+![Customer Behaviour Dashboard](dashboard/Customer-Behavior-Dashboard.png)
+
 ### Key Performance Indicators
 
 - Number of Customers
