@@ -1,6 +1,7 @@
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
+env/
 
 # Python cache
 __pycache__/
@@ -12,5 +13,16 @@ __pycache__/
 # VS Code
 .vscode/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+credentials.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
