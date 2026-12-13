@@ -216,6 +216,13 @@ GitHub: [@Eashwar1777](https://github.com/Eashwar1777)
 
 Project Repository: [Customer Shopping Behaviour Analysis](https://github.com/Eashwar1777/Customer-Shopping-Behaviour)
 
+## Project Documentation
+
+| Document | Description |
+|---|---|
+| [Executive Project Report](Reports/Customer_Shopping_Behaviour_Analysis.pdf) | Detailed analytical findings and business recommendations |
+| [Project Presentation](Reports/Customer_Shopping_Behaviour_Presentation.pptx) | Project overview and key insights |
+
 ---
 
 *Transforming customer transaction data into meaningful business insights through data analytics and visualization.*
